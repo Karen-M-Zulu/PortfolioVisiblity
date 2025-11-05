@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">   
+</head>
+<body class="light-mode">
+    <div class="theme-toggle-container" style="position: fixed; top: 20px; right: 20px; z-index: 1001;">
+        <label class="theme-toggle">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+    
+    <div class="bubbles" id="bubbles"></div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Academic Portfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Academic Results ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="year1.html">Year 1 Results</a>
+                        <a href="year2.html">Year 2 Results</a>
+                        <a href="year3.html">Year 3 Results</a>
+                        <a href="year4.html">Year 4 Results</a>
+                    </div>
+                </li>
+                <li><a href="project.html" class="nav-link">Programming Projects</a></li>
+                <li><a href="Career.html" class="nav-link">Career Goals</a></li>
+                <li><a href="Profile.html" class="nav-link">Profile</a></li>
+                <li class="theme-toggle-alt" id="themeToggleAlt">
+                    <span class="toggle-icon">🌙</span>
+                </li>
+                <li><a href="index.html" class="nav-link logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="welcome-banner">
+            <div>
+                <p class="datetime" id="datetime"></p>
+                <h1>Welcome Back!</h1>
+                <p>Your journey is being tracked and visualized.</p>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="page-title">Quick Academic Stats</h2>
+            <div class="stats-section">
+                <div class="stat-card">
+                    <h3>3.91</h3>
+                    <p>Final GPA (4.0 Scale)</p>
+                </div>
+                <div class="stat-card">
+                    <h3>First Class</h3>
+                    <p>Degree Classification</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="page-title">Student Overview</h2>
+            <p class="bio">
+                A highly motivated and results-driven Information Technology graduate with a specialization in Data Science and Software Development. Excelling in complex problem-solving, algorithm design, and full-stack development. Committed to leveraging technical expertise to drive innovation and efficiency.
+            </p>
+        </div>
+        
+        <div class="glass-card video-section">
+            <h2 class="page-title">Student Portfolio Introduction</h2>
+            <div class="instruction-video">
+                <video controls class="responsive-video" id="videoPlayer" poster="video_thumbnail.jpg">
+                    <source src="intro_video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-description">
+                    *A brief walkthrough of the portfolio's key features and academic highlights.*
+                </div>
+            </div>
+        </div>
+
+        <div class="analog-clock-container">
+            <div class="analog-clock">
+                <div class="center-dot"></div>
+                <div class="clock-number" style="transform: rotate(30deg) translate(0, -100px);"><span style="transform: rotate(-30deg);">1</span></div>
+                <div class="clock-number" style="transform: rotate(60deg) translate(0, -100px);"><span style="transform: rotate(-60deg);">2</span></div>
+                <div class="clock-number" style="transform: rotate(90deg) translate(0, -100px);"><span style="transform: rotate(-90deg);">3</span></div>
+                <div class="clock-number" style="transform: rotate(120deg) translate(0, -100px);"><span style="transform: rotate(-120deg);">4</span></div>
+                <div class="clock-number" style="transform: rotate(150deg) translate(0, -100px);"><span style="transform: rotate(-150deg);">5</span></div>
+                <div class="clock-number" style="transform: rotate(180deg) translate(0, -100px);"><span style="transform: rotate(-180deg);">6</span></div>
+                <div class="clock-number" style="transform: rotate(210deg) translate(0, -100px);"><span style="transform: rotate(-210deg);">7</span></div>
+                <div class="clock-number" style="transform: rotate(240deg) translate(0, -100px);"><span style="transform: rotate(-240deg);">8</span></div>
+                <div class="clock-number" style="transform: rotate(270deg) translate(0, -100px);"><span style="transform: rotate(-270deg);">9</span></div>
+                <div class="clock-number" style="transform: rotate(300deg) translate(0, -100px);"><span style="transform: rotate(-300deg);">10</span></div>
+                <div class="clock-number" style="transform: rotate(330deg) translate(0, -100px);"><span style="transform: rotate(-330deg);">11</span></div>
+                <div class="clock-number" style="transform: rotate(360deg) translate(0, -100px);"><span style="transform: rotate(-360deg);">12</span></div>
+                
+                <div class="hand hour-hand" id="hourHand"></div>
+                <div class="hand minute-hand" id="minuteHand"></div>
+                <div class="hand second-hand" id="secondHand"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2023 Academic Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
